@@ -1,0 +1,2 @@
+_Distance to camera calculates the distance in 2d space without using depth sensor, but still has issues._
+_If integrated into the object detection code, it ends up detecting a random object and shows the distance to it within the defined thresholds_
